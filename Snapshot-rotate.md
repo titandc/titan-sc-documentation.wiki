@@ -1,4 +1,4 @@
-# Titan-sc-cli snapshot rotate
+# Summary
 
 - [Titan-sc-cli snapshot rotate](#titan-sc-cli-snapshot-rotate)
   - [Français](#français)
@@ -8,11 +8,11 @@
     - [Installation of the `titan-sc` tool](#installation-of-the-titan-sc-tool)
     - [Create the scheduled task](#create-the-scheduled-task)
 
-## Français
+# Français
 
 *Cette procédure décrit comment automatiser la création des snapshots de vos serveurs hébergées sur Titan SmallCloud depuis une machine Windows.*
 
-### Installation de l'outil `titan-sc` (création de snapshots depuis la ligne de commande)
+## Installation de l'outil `titan-sc` (création de snapshots depuis la ligne de commande)
 
 La documentation d'installation se trouve [ici](https://github.com/titandc/titan-sc-cli).
 
@@ -20,7 +20,7 @@ L'outil en ligne de commande est automatiquement installé dans le répertoire `
 
 Après avoir réalisé la configuration via la commande `titan-sc setup`, le fichier de configuration `config` se situe dans le répertoire `C:\Program Files\titan-sc\`.
 
-### Créer une tâche planifiée (automatisation des snapshots)
+## Créer une tâche planifiée (automatisation des snapshots)
 
 Ouvrir le planificateur de tâche de Windows.
 
@@ -46,11 +46,11 @@ Valider la création de la tâche.
 
 Le snapshot créé est consultable depuis l'interface Titan SmallCloud.
 
-## English
+# English
 
 *This procedure explains how to take automatic snapshots of your servers hosted on Titan SmallCloud from a Windows machine.*
 
-### Installation of the `titan-sc` tool (take snapshots from command line)
+## Installation of the `titan-sc` tool (take snapshots from command line)
 
 The installation documentation can be found here [here](https://github.com/titandc/titan-sc-cli).
 
@@ -58,7 +58,7 @@ By default, the command line tool is installed in the `C: \ Program Files \ tita
 
 After configuring the tool via the `titan-sc setup` command, the `config` configuration file is located in the `C: \ Program Files \ titan-sc \` directory.
 
-### Create the scheduled task
+## Create the scheduled task
 
 Open the Windows Task Scheduler.
 
