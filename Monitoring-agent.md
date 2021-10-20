@@ -1,10 +1,3 @@
-# CHANGELOG
-
-## 1.0.0
-
-* First version released 
-* Get statistics about RAM/CPU/DISK
-
 # Linux
 
 ## Sommaire
@@ -188,3 +181,10 @@ If graphics do not appear or if you have any doubt, please reboot your machine.
 A reboot is required if the machine has not been restarted since March 10, 2021. This restart **must** be executed via the Titan SmallCloud interface. A *software* restart (eg. using `reboot` or `shutdown -r` commands) is not sufficient.
 
 <img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/reboot-en.png" width="300"/>
+
+# CHANGELOG
+
+## 1.0.0
+
+* First version released 
+* Get statistics about RAM/CPU/DISK
