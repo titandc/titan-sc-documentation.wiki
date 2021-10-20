@@ -4,7 +4,7 @@ Ce wiki contient la documentation des différents outils mis à destination de n
 
 Ce wiki vous présente :
 
-* l'installation de l'outil titan-monitoring sous [Windows ou Linux](titan-monitoring/)
+* l'installation de l'outil titan-monitoring sous [Windows ou Linux](https://github.com/titandc/titan-sc-documentation/wiki/Monitoring-agent)
 * l'automatisation de la [création de snapshots](titan-sc-cli-snapshot-rotate/) sous Windows à l'aide de l'outil `titan-sc`
 
 # English
