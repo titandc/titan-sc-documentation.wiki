@@ -25,15 +25,15 @@ Ouvrir le planificateur de tâche de Windows.
 
 Créer une tâche :
 
-<img src="/assets/img/windows-create-task-description.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/windows-create-task-description.png" width="700"/>
 
 Ajouter un élément de déclenchement. Note: Le temps d'attente minimal entre deux snapshots est de 30 minutes.
 
-<img src="/assets/img/windows-create-trigger.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/windows-create-trigger.png" width="700"/>
 
 Ajouter une action :
 
-<img src="/assets/img/windows-create-action.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/windows-create-action.png" width="700"/>
 
 * `Program/script` : Chemin complet vers le binaire `titan-sc.exe`. Dans l'exemple : `C:\Program Files\titan-sc\titan-sc.exe`
 * `Add arguments (optional)` : Arguments du binaire pour l'exécution de la commande choisi. Ici : `snapshot rotate --server-uuid "<server_uuid>" -f`
@@ -63,15 +63,15 @@ Open the Windows Task Scheduler.
 
 Create a task:
 
-<img src="/assets/img/windows-create-task-description.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/windows-create-task-description.png" width="700"/>
 
 Add a trigger element. The time between two snapshots is at least 30 minutes.
 
-<img src="/assets/img/windows-create-trigger.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/windows-create-trigger.png" width="700"/>
 
 Add an action
 
-<img src="/assets/img/windows-create-action.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/windows-create-action.png" width="700"/>
 
 * `Program/script` : Full path to the `titan-sc.exe` binary. In the example: `C:\Program Files\titan-sc\titan-sc.exe`
 * `Add arguments (optional)` : Arguments/options of the binary to execute the chosen command. Here: `snapshot rotate --server-uuid "<server_uuid>" -f`
