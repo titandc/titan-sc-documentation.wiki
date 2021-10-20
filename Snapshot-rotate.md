@@ -1,12 +1,11 @@
 # Summary
 
-- [Titan-sc-cli snapshot rotate](#titan-sc-cli-snapshot-rotate)
-  - [Français](#français)
-    - [Installation de l'outil `titan-sc`](#installation-de-loutil-titan-sc)
-    - [Créer la tâche planifiée](#créer-la-tâche-planifiée)
-  - [English](#english)
-    - [Installation of the `titan-sc` tool](#installation-of-the-titan-sc-tool)
-    - [Create the scheduled task](#create-the-scheduled-task)
+- [Français](#français)
+  - [Installation de l'outil `titan-sc`](#installation-de-loutil-titan-sc)
+  - [Créer la tâche planifiée](#créer-la-tâche-planifiée)
+- [English](#english)
+  - [Installation of the `titan-sc` tool](#installation-of-the-titan-sc-tool)
+  - [Create the scheduled task](#create-the-scheduled-task)
 
 # Français
 
