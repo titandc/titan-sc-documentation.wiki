@@ -182,7 +182,7 @@ A reboot is required if the machine has not been restarted since March 10, 2021.
 
 <img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/reboot-en.png" width="300"/>
 
-# CHANGELOG
+# Changelog
 
 ## 1.0.0
 
