@@ -21,7 +21,7 @@ Afin de bénéficier de l'ensemble des statistiques présentes sur la dashboard 
 
 L'ensemble des machines dont les données de monitoring sont manquantes remontent les gauges suivantes :
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/missing-metrics-fr.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/missing-metrics-fr.png" width="700"/>
 
 ### 2) Installer l'outil
 
@@ -50,7 +50,7 @@ Si vous avez le moindre doute, redémarrez la machine. Une machine qui n'aura pa
 
 Il faut **impérativement** redémarrer la machine depuis l'interface Titan SmallCloud, un redémarrage *software* (via la commande `reboot` ou `shutdown -r` par exemple) n'est pas suffisante.
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/reboot-fr.png" width="300"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/reboot-fr.png" width="300"/>
 
 ---
 
@@ -64,7 +64,7 @@ In order to benefit from all the statistics present on the Titan SmallCloud dash
 
 Only the machines reporting the following incomplete metric gauges are concerned by the operation:
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/missing-metrics-en.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/missing-metrics-en.png" width="700"/>
 
 ### 2) Installation of the tool
 
@@ -92,7 +92,7 @@ If graphics do not appear or if you have any doubt, please reboot your machine.
 
 A restart of the machine is required if it has not been restarted since March 10, 2021. This restart **must** be executed via the Titan SmallCloud interface. A *software* restart (eg. using `reboot` or `shutdown -r` commands) is not sufficient.
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/reboot-en.png" width="300"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/reboot-en.png" width="300"/>
 
 
 # Windows
@@ -127,11 +127,11 @@ Téléchargez l'outil de [monitoring](https://repo.titandc.io/monitoring-client/
 
 Trouvez l'emplacement où il a été enregistré puis exécutez-le, le message suivant va apparaître :
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/windows-security.png" width="500"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-security.png" width="500"/>
 
 Une fois l'installation terminée, un service Windows sera automatiquement lancé. Les statistiques sont maintenant affichées sur l'interface Titan SmallCloud.
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/metrics-fr.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/metrics-fr.png" width="700"/>
 
 ### 2) Redémarrer la machine
 
@@ -141,7 +141,7 @@ Si les jauges et graphiques n'apparaissent pas ou que vous avez le moindre doute
 
 Il faut **impérativement** redémarrer la machine depuis l'interface Titan SmallCloud, un redémarrage *software* (via la commande `reboot` ou `shutdown -r` par exemple) n'est pas suffisante.
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/reboot-fr.png" width="300"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/reboot-fr.png" width="300"/>
 
 ---
 
@@ -166,11 +166,11 @@ Download the [monitoring](https://repo.titandc.io/monitoring-client/install-tita
 
 Find the location where it was saved and then execute it, the following message will appear:
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/windows-security.png" width="500"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-security.png" width="500"/>
 
 The installation will take place and once completed, a Windows service will be automatically launched. You should now have the statistics in your Titan SmallCloud interface.
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/metrics-en.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/metrics-en.png" width="700"/>
 
 ### 2) Restart the machine
 
@@ -180,7 +180,7 @@ If graphics do not appear or if you have any doubt, please reboot your machine.
 
 A reboot is required if the machine has not been restarted since March 10, 2021. This restart **must** be executed via the Titan SmallCloud interface. A *software* restart (eg. using `reboot` or `shutdown -r` commands) is not sufficient.
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/fix-home/assets/img/reboot-en.png" width="300"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/reboot-en.png" width="300"/>
 
 # Changelog
 
