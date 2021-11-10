@@ -16,7 +16,7 @@ Durant le processus de création de la machine, un utilisateur non-root sera cr�
 
 ### Clé SSH
 
-*Lorsqu'une clé SSH est utilisé, elle est ajoutée à l'utilisateur root et à l'utilisateur non-root.*
+*Lorsqu'une clé SSH est utilisée, elle est ajoutée à l'utilisateur root et à l'utilisateur non-root.*
 
 Il est possible soit de se connecter en root directement, soit avec l'utilisateur non-root créé durant le processus de création de la machine et passer en root par la suite.
 
