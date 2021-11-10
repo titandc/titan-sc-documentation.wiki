@@ -111,8 +111,8 @@ systemctl restart networking
 Finally, you have to add the IPv6 name servers in the `/etc/resolv.conf` file:
 
 ```
-nameserver 2606: 4700: 4700 :: 1111
-nameserver 2606: 4700: 4700 :: 1001
+nameserver 2606:4700:4700::1111
+nameserver 2606:4700:4700::1001
 ```
 
 It is possible to check the IPv6 using this command:
@@ -136,14 +136,14 @@ IPV6_DEFAULTGW = 2a04:f600:4454:48:8000::1
 Then, restart the network service :
 
 ```bash
-systemctl restart networking
+systemctl restart network
 ```
 
-Finally, you have to add the IPv6 name servers in the `/ etc / resolv.conf` file:
+Finally, you have to add the IPv6 name servers in the `/etc/resolv.conf` file:
 
 ```
-nameserver 2606: 4700: 4700 :: 1111
-nameserver 2606: 4700: 4700 :: 1001
+nameserver 2606:4700:4700::1111
+nameserver 2606:4700:4700::1001
 ```
 
 It is possible to test IPv6 using this command:
