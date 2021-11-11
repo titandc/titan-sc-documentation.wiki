@@ -30,7 +30,7 @@ ssh <USER-NON-ROOT>@<IP>
 
 *Lorsqu'un mot de passe est utilisé, le mot de passe sera appliqué à l'utilisateur root et à l'utilisateur non-root.*
 
-Par défaut, la connexion en root en utilisant un mot de passe n'est pas autorisé. Il est **obligatoire** de passer par l'utilisateur non-root créé durant le processus de création puis de se connecter en root.
+Par défaut, la connexion SSH en root en utilisant un mot de passe n'est pas autorisé. Il est **obligatoire** de passer par l'utilisateur non-root créé durant le processus de création puis de se connecter en root.
 
 ```bash
 ssh <USER-NON-ROOT>@<IP>
