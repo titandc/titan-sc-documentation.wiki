@@ -39,7 +39,7 @@ Ouvrir le planificateur de tâche de Windows : `taskschd.msc`.
 
 Dans le panneau de droite, cliquer sur `Create task` puis paramétrez la tâche :
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-task-description.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-task-description.png" />
 
 Dans l'onglet `Triggers`, cliquer sur le bouton `New` pour ajouter un élément de déclenchement. Veuillez noter que le temps d'attente minimal entre deux snapshots est de 30 minutes. Si un snapshot est déclenché moins de 30 minutes avant le précédent, une erreur sera renvoyée.
 
@@ -51,11 +51,11 @@ Nous recommendons de faire des snapshots au moins tous les deux jours :
 
 Ainsi, si un problème survient, il est possible de restaurer un snapshot datant de plusieurs jours.
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-trigger.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-trigger.png" />
 
 Dans l'onglet `Actions`, cliquer sur le bouton `New`.
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-action.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-action.png" />
 
 * `Program/script` : En cliquant sur le bouton `Browse`, aller chercher l'executable `titan-sc.exe`. Dans l'exemple : `C:\Program Files\titan-sc\titan-sc.exe`
 * `Add arguments (optional)` : Arguments du binaire pour l'exécution de la commande choisie. Ici : `snapshot rotate --server-uuid <server_uuid> -f`. *Le `<server_uuid>` peut être trouvé sur l'interface Titan SmallCloud, sur la page du serveur, en cliquant sur le bouton "Plus d'informations".*
@@ -98,7 +98,7 @@ Open the Windows task scheduler: `taskschd.msc`.
 
 In the right panel, click on the `Create task` button then configure the task:
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-task-description.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-task-description.png" />
 
 In the `Triggers` tab, click on the `New` button to add a trigger element. Please note that the minimum wait time between snapshots is 30 minutes. If a snapshot is triggered less than 30 minutes before the previous one, an error will be returned.
 
@@ -110,11 +110,11 @@ We recommend taking snapshots at least every two days:
 
 Thus, if a problem arises, it is possible to restore a snapshot that is several days old.
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-trigger.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-trigger.png" />
 
 In the `Actions` tab, click on the` New` button.
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-action.png" width="700"/>
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-action.png" />
 
 * `Program/script`: By clicking on the `Browse` button, find the executable `titan-sc.exe`. In the example: `C:\Program Files\titan-sc\titan-sc.exe`
 * `Add arguments (optional)`: Arguments of the binary for the execution of the chosen command. Here: `snapshot rotate --server-uuid <server_uuid> -f`. *The `<server_uuid>` can be found on the Titan SmallCloud interface, on the server page, by clicking the "More information" button.*
