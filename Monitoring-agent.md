@@ -1,16 +1,29 @@
+# Sommaire
+
+- [Sommaire](#sommaire)
+- [Linux](#linux)
+  - [Français](#français)
+    - [1) Détecter les machines qui ne bénéficient pas encore de l'outil de monitoring](#1-détecter-les-machines-qui-ne-bénéficient-pas-encore-de-loutil-de-monitoring)
+    - [2) Installer l'outil](#2-installer-loutil)
+    - [3) Redémarrer la machine](#3-redémarrer-la-machine)
+  - [English](#english)
+    - [1) Detect machines requiring manual installation](#1-detect-machines-requiring-manual-installation)
+    - [2) Installation of the tool](#2-installation-of-the-tool)
+    - [3) Restart the machine](#3-restart-the-machine)
+- [Windows](#windows)
+  - [Français](#français-1)
+    - [1) Détecter les machines qui ne bénéficient pas encore de l'outil de monitoring](#1-détecter-les-machines-qui-ne-bénéficient-pas-encore-de-loutil-de-monitoring-1)
+    - [2) Installation de l'outil](#2-installation-de-loutil)
+    - [3) Redémarrer la machine](#3-redémarrer-la-machine-1)
+  - [English](#english-1)
+    - [1) Detect machines requiring manual installation](#1-detect-machines-requiring-manual-installation-1)
+    - [2) Installation of the tool](#2-installation-of-the-tool-1)
+    - [3) Restart the machine](#3-restart-the-machine-1)
+- [Changelog](#changelog)
+  - [1.0.0](#100)
+
+
 # Linux
-
-## Sommaire
-
-- [Français](#français)
-  - [1) Détecter les machines qui ne bénéficient pas encore de l'outil de monitoring](#1-détecter-les-machines-qui-ne-bénéficient-pas-encore-de-loutil-de-monitoring)
-  - [2) Installer l'outil](#2-installer-loutil)
-  - [3) Redémarrer la machine](#3-redémarrer-la-machine)
-- [English](#english)
-  - [1) Detect machines requiring manual installation](#1-detect-machines-requiring-manual-installation)
-  - [2) Installation of the tool](#2-installation-of-the-tool)
-  - [3) Restart the machine](#3-restart-the-machine)
-
 ## Français
 
 Afin de bénéficier de l'ensemble des statistiques présentes sur la dashboard de Titan SmallCloud, il est dorénavant nécessaire d'installer un service sur Linux/FreeBSD.
@@ -97,15 +110,6 @@ A restart of the machine is required if it has not been restarted since March 10
 
 # Windows
 
-## Summary
-
-- [Français](#français)
-  - [1) Installation de l'outil](#1-installation-de-loutil)
-  - [2) Redémarrer la machine](#2-redémarrer-la-machine)
-- [English](#english)
-  - [1) Installation of the tool](#1-installation-of-the-tool)
-  - [2) Restart the machine](#2-restart-the-machine)
-
 ## Français
 
 *Cette procédure est valable pour l'ensemble des OS Windows proposés par Titan SmallCloud.*
@@ -121,7 +125,13 @@ L'installation de l'outil `titan-monitoring` a été testé sur les versions sui
 
 *Veuillez noter que pour l'instant, les binaires de l'outil `titan-monitoring` et de son installeur ne sont pas encore signés.*
 
-### 1) Installation de l'outil
+### 1) Détecter les machines qui ne bénéficient pas encore de l'outil de monitoring
+
+L'ensemble des machines dont les données de monitoring sont manquantes remontent les gauges suivantes :
+
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/missing-metrics-fr.png" width="700"/>
+
+### 2) Installation de l'outil
 
 Téléchargez l'outil de [monitoring](https://repo.titandc.io/monitoring-client/install-titan-mc.exe) sur votre machine Windows.
 
@@ -133,7 +143,7 @@ Une fois l'installation terminée, un service Windows sera automatiquement lanc�
 
 <img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/metrics-fr.png" width="700"/>
 
-### 2) Redémarrer la machine
+### 3) Redémarrer la machine
 
 *Si la machine a été redémarrée après la date du 10 mars 2021, cette étape est facultative.*
 
@@ -160,7 +170,13 @@ The installation of the `titan-monitoring` tool has been tested on the following
 
 *Please note that, at this time, `titan-monitoring` and installation binaries are not yet signed.* 
 
-### 1) Installation of the tool
+### 1) Detect machines requiring manual installation
+
+Only the machines reporting the following incomplete metric gauges are concerned by the operation:
+
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/missing-metrics-en.png" width="700"/>
+
+### 2) Installation of the tool
 
 Download the [monitoring](https://repo.titandc.io/monitoring-client/install-titan-mc.exe) tool on your Windows machine.
 
@@ -172,7 +188,7 @@ The installation will take place and once completed, a Windows service will be a
 
 <img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/metrics-en.png" width="700"/>
 
-### 2) Restart the machine
+### 3) Restart the machine
 
 *If the machine has been restarted since March 10, 2021, this step is optional.*
 
