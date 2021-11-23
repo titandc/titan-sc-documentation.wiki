@@ -57,7 +57,7 @@ Dans l'onglet `Actions`, cliquer sur le bouton `New`.
 
 <img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-action.png" />
 
-* `Program/script` : En cliquant sur le bouton `Browse`, aller chercher l'executable `titan-sc.exe`. Dans l'exemple : `C:\Program Files\titan-sc\titan-sc.exe`
+* `Program/script` : En cliquant sur le bouton `Browse`, allez chercher l'executable `titan-sc.exe`. Dans l'exemple : `"C:\Program Files\titan-sc\titan-sc.exe"`
 * `Add arguments (optional)` : Arguments du binaire pour l'exécution de la commande choisie. Ici : `snapshot rotate --server-uuid <server_uuid> -f`. *Le `<server_uuid>` peut être trouvé sur l'interface Titan SmallCloud, sur la page du serveur, en cliquant sur le bouton "Plus d'informations".*
 * `Start in (optional)` : Répertoire d'exécution de la tâche. Dans notre cas, il est nécessaire de renseigner le chemin où se situe le binaire pour permettre la lecture du fichier de configuration : `C:\Program Files\titan-sc\`
 
@@ -116,7 +116,7 @@ In the `Actions` tab, click on the` New` button.
 
 <img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/windows-create-action.png" />
 
-* `Program/script`: By clicking on the `Browse` button, find the executable `titan-sc.exe`. In the example: `C:\Program Files\titan-sc\titan-sc.exe`
+* `Program/script`: By clicking on the `Browse` button, find the executable `titan-sc.exe`. In the example: `"C:\Program Files\titan-sc\titan-sc.exe"`
 * `Add arguments (optional)`: Arguments of the binary for the execution of the chosen command. Here: `snapshot rotate --server-uuid <server_uuid> -f`. *The `<server_uuid>` can be found on the Titan SmallCloud interface, on the server page, by clicking the "More information" button.*
 * `Start in (optional)`: Directory for executing the task. In our case, it is necessary to enter the path where the binary is located to allow reading of the configuration file: `C:\Program Files\titan-sc\`
 
