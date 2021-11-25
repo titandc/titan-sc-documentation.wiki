@@ -195,7 +195,7 @@ ping6 google.com
 
 On Pfsense, the modifications to add IPv6 are made on the Web UI. First, you have to connect to the Pfsense interface. Once done, click on the "Interfaces" link in the navigation bar then on "WAN".
 
-<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-interface.png" width="100" height="100" />
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-interface.png" width="100" />
 
 In the "General configuration" part, make sure that the `IPv6 Configuration Type` field is set to `Static IPv6`.
 
