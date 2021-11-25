@@ -36,7 +36,7 @@ MariaDB Galera est une solution de clustering multi-maître permettant ainsi d'�
 
 [MariaDB Galera](https://mariadb.com/kb/en/mariadb-replication-overview-for-sql-server-users/#raft-and-the-primary-cluster) étant basé sur le protocole [RAFT](https://raft.github.io/) pour la prise de décision en interne dans le cluster, il est recommandé de disposer d’un nombre de noeuds impair.
 
-Cette documentation a été testé sur :
+Cette documentation a été testée sur :
 * Debian 11 (bullseye)
 * MariaDB 10.6
 
