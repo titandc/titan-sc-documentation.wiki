@@ -85,21 +85,25 @@ ping6 google.com
 
 Sur Pfsense, les modifications pour ajouter l'IPv6 se font sur l'interface. Dans un premier temps, il faut se connecter sur l'interface Pfsense. Une fois fait, cliquer sur le lien "Interfaces" dans la barre de navigation puis sur "WAN".
 
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-interface.png" />
+
 Dans la partie "General configuration", assurez-vous que le champ `IPv6 Configuration Type` soit sur `Static IPv6`.
 
 <img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-general-configuration.png" />
 
-Une nouvelle partie nommée "Static IPv6 Configuration" va apparaître. Dans le champ `IPv6 address`, copiez l'adresse IPv6 présente sur l'interface SmallCloud. Le netmask doit être `80`.
+Une nouvelle partie nommée "Static IPv6 Configuration" va apparaître. Dans le champ `IPv6 address`, copiez l'adresse IPv6 présente sur l'interface SmallCloud. Le netmask doit être mis à `80`.
+
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-static-configuration-before-gw.png" />
 
 Cliquer sur le bouton "Add a new gateway". Dans le champ `Gateway IPv6`, ajoutez la passerelle `2a04:f600:4454:48:8000::1` puis validez.
 
 <img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-new-gateway.png" />
 
-La configuration de l'IPv6 va ressembler à ceci
+La configuration de l'IPv6 va ressembler à ceci :
 
 <img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-static-configuration.png" />
 
-Sauvegardez les modifications.
+Sauvegarder les modifications. Une fois sauvegardé, n'oubliez pas d'appliquer les modifications comme l'indique le message !
 
 Pour finir, il faut ajouter les serveurs de noms en IPv6 dans le fichier `/etc/resolv.conf` :
 
@@ -191,11 +195,15 @@ ping6 google.com
 
 On Pfsense, the modifications to add IPv6 are made on the Web UI. First, you have to connect to the Pfsense interface. Once done, click on the "Interfaces" link in the navigation bar then on "WAN".
 
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-interface.png" />
+
 In the "General configuration" part, make sure that the `IPv6 Configuration Type` field is set to `Static IPv6`.
 
 <img src = "https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-general-configuration.png" />
 
 A new part named "Static IPv6 Configuration" will appear. In the `IPv6 address` field, copy the IPv6 address present on the SmallCloud interface. The network mask must be set to `80`.
+
+<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-static-configuration-before-gw.png" />
 
 Click on the "Add a new gateway" button. In the `Gateway IPv6` field, add the gateway `2a04:f600:4454:48:8000::1` then validate.
 
@@ -205,7 +213,7 @@ The IPv6 configuration will look like this :
 
 <img src = "https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-static-configuration.png" />
 
-Save the changes.
+Save the changes. Once saved, don't forget to apply the changes! 
 
 Finally, you have to add the IPv6 name servers in the `/etc/resolv.conf` file:
 
