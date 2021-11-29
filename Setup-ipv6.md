@@ -5,6 +5,7 @@
     - [Debian like](#debian-like)
     - [RedHat like](#redhat-like)
     - [Pfsense](#pfsense)
+- [Expliquer le mode de connexion (SSH) + voir si pas de cli via l'interface](#expliquer-le-mode-de-connexion-ssh--voir-si-pas-de-cli-via-linterface)
   - [English](#english)
     - [Debian like](#debian-like-1)
     - [RedHat like](#redhat-like-1)
@@ -83,9 +84,7 @@ ping6 google.com
 
 ### Pfsense
 
-Sur Pfsense, les modifications pour ajouter l'IPv6 se font sur l'interface. Dans un premier temps, il faut se connecter sur l'interface Pfsense. Une fois fait, cliquer sur le lien "Interfaces" dans la barre de navigation puis sur "WAN".
-
-<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-interface.png" width="50%" height="50%" />
+Sur l'interface de Pfsense, se rendre sur `Interfaces` > `WAN`.
 
 Dans la partie "General configuration", assurez-vous que le champ `IPv6 Configuration Type` soit sur `Static IPv6`.
 
@@ -105,6 +104,7 @@ La configuration de l'IPv6 va ressembler à ceci :
 
 Sauvegarder les modifications. Une fois sauvegardé, n'oubliez pas d'appliquer les modifications comme l'indique le message !
 
+# Expliquer le mode de connexion (SSH) + voir si pas de cli via l'interface
 Pour finir, il faut ajouter les serveurs de noms en IPv6 dans le fichier `/etc/resolv.conf` :
 
 ```
@@ -193,9 +193,7 @@ ping6 google.com
 
 ### Pfsense
 
-On Pfsense, the modifications to add IPv6 are made on the Web UI. First, you have to connect to the Pfsense interface. Once done, click on the "Interfaces" link in the navigation bar then on "WAN".
-
-<img src="https://github.com/titandc/titan-sc-documentation/blob/main/assets/img/ipv6-pfsense-interface.png" width="50%" height="50%" />
+On the Pfsense Web UI, go to `Interfaces` > `WAN`.
 
 In the "General configuration" part, make sure that the `IPv6 Configuration Type` field is set to `Static IPv6`.
 
