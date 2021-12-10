@@ -4,11 +4,15 @@
   - [Français](#français)
     - [Debian like](#debian-like)
     - [RedHat like](#redhat-like)
+      - [network-scripts](#network-scripts)
+      - [NetworkManager](#networkmanager)
     - [Pfsense](#pfsense)
 - [Expliquer le mode de connexion (SSH) + voir si pas de cli via l'interface](#expliquer-le-mode-de-connexion-ssh--voir-si-pas-de-cli-via-linterface)
   - [English](#english)
     - [Debian like](#debian-like-1)
     - [RedHat like](#redhat-like-1)
+      - [network-scripts](#network-scripts-1)
+      - [NetworkManager](#networkmanager-1)
     - [Pfsense](#pfsense-1)
 
 ## Français
@@ -53,6 +57,12 @@ ping6 google.com
 
 ### RedHat like
 
+#### network-scripts
+
+*Cette partie de la documentation s'adresse aux distributions ayant le paquet `network-scripts` installé. Pour vérifier que le paquet que le paquet est installé, veuillez utiliser la commande suivante `rpm -qa | grep network-scripts`.*
+
+*A partir de CentOS 9 stream, `network-scripts` n'est plus utilisé.*
+
 Sur des machines ayant comme base RedHat (CentOS, Fedora, ...) il faut ouvrir le fichier `/etc/sysconfig/network-scripts/ifcfg-enp1s0` et ajouter/modifier ces lignes :
 
 ```
@@ -67,6 +77,32 @@ Puis redémarrer le service réseau :
 
 ```bash
 systemctl restart network
+```
+
+Pour finir, il faut ajouter les serveurs de noms en IPv6 dans le fichier `/etc/resolv.conf` :
+
+```
+nameserver 2606:4700:4700::1111
+nameserver 2606:4700:4700::1001
+```
+
+Il est possible de tester l'IPv6 en utilisant cette commande :
+
+```
+ping6 google.com
+```
+
+#### NetworkManager
+
+*Cette partie de la documentation s'adresse aux distributions dont le réseau est géré par `NetworkManager`. Pour vérifier que le réseau est géré par `NetworkManager`, veuillez taper la commande `nmcli device status` et vous assurer que le champ `STATE` de l'interface **ne soit pas** en `non-géré`.*
+
+Tapez les commandes suivantes :
+
+```bash
+nmcli con modify enp1s0 ipv6.address <ADRESSE_IPV6> # Ajout de l'adresse IPv6
+nmcli con modify enp1s0 ipv6.method manual # DHCP n'est pas utilisé
+nmcli con modify enp1s0 ipv6.gateway 2a04:f600:4454:48:8000::1 # Ajout de la Gateway
+systemctl restart NetworkManager
 ```
 
 Pour finir, il faut ajouter les serveurs de noms en IPv6 dans le fichier `/etc/resolv.conf` :
@@ -162,6 +198,12 @@ ping6 google.com
 
 ### RedHat like
 
+#### network-scripts
+
+*This part of the documentation is intended for distributions that have the `network-scripts` package installed. To verify that the package is installed, please use the following command `rpm -qa | grep network-scripts`.*
+
+*As of CentOS 9 stream, `network-scripts` is no longer used.*
+
 On machines with RedHat-based (CentOS, Fedora, ...) you have to open the file `/etc/sysconfig/network-scripts/ifcfg-enp1s0` and add/modify these lines:
 
 ```
@@ -183,6 +225,32 @@ Finally, you have to add the IPv6 name servers in the `/etc/resolv.conf` file:
 ```
 nameserver 2606:4700:4700::1111
 nameserver 2606:4700:4700::1001
+```
+
+It is possible to test IPv6 using this command:
+
+```
+ping6 google.com
+```
+
+#### NetworkManager
+
+*This part of the documentation is intended for distributions whose network is managed by `NetworkManager`. To verify that the network is managed by `NetworkManager`, please type the command `nmcli device status` and make sure that the `STATE` field of the interface **is not** in `unmanaged`.*
+
+Type the following commands:
+
+```bash
+nmcli con modify enp1s0 ipv6.address <IPV6_ADDRESS> # Adding the IPv6 address
+nmcli con modify enp1s0 ipv6.method manual # DHCP is not used
+nmcli con modify enp1s0 ipv6.gateway 2a04:f600:4454:48:8000::1 # Adding the Gateway
+systemctl restart NetworkManager
+```
+
+Finally, you have to add the IPv6 name servers in the `/etc/resolv.conf` file:
+
+```
+nameserver 2606: 4700: 4700 :: 1111
+nameserver 2606: 4700: 4700 :: 1001
 ```
 
 It is possible to test IPv6 using this command:
