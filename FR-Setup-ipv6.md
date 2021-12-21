@@ -6,7 +6,6 @@
       - [network-scripts](#network-scripts)
       - [NetworkManager](#networkmanager)
     - [Pfsense](#pfsense)
-- [Expliquer le mode de connexion (SSH) + voir si pas de cli via l'interface](#expliquer-le-mode-de-connexion-ssh--voir-si-pas-de-cli-via-linterface)
 
 Il est possible de bénéficier d'une IPv6 avec sa machine SmallCloud. Pour se faire, il faut se rendre sur l'interface SmallCloud de sa machine. Par défaut, les machines ne sont pas livrées avec l'IPv6.
 
@@ -131,7 +130,6 @@ La configuration de l'IPv6 va ressembler à ceci :
 
 Sauvegarder les modifications. Une fois sauvegardé, n'oubliez pas d'appliquer les modifications comme l'indique le message !
 
-# Expliquer le mode de connexion (SSH) + voir si pas de cli via l'interface
 Pour finir, il faut ajouter les serveurs de noms en IPv6 dans le fichier `/etc/resolv.conf` :
 
 ```
