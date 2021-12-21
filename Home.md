@@ -8,7 +8,7 @@ Ce wiki vous présente :
 * la génération d'un [certificat SSL](https://github.com/titandc/titan-sc-documentation/wiki/FR-Certbot) à l'aide de let's encrypt
 * la configuration d'un cluster [MariaDB Galera](https://github.com/titandc/titan-sc-documentation/wiki/FR-Mariadb-galera)
 * la configuration d'un serveur [Pure-ftpd](https://github.com/titandc/titan-sc-documentation/wiki/FR-Pure-ftpd-virtual-users) avec des utilisateurs virtuels.
-* la [configuration](https://github.com/titandc/titan-sc-documentation/wiki/Setup-ipv6#français) de l'IPv6 sous Linux
+* la [configuration](https://github.com/titandc/titan-sc-documentation/wiki/FR-Setup-ipv6) de l'IPv6 sous Linux
 
 # English
 
@@ -20,4 +20,4 @@ This wiki presents to you:
 * the generation of an [SSL certificate](https://github.com/titandc/titan-sc-documentation/wiki/EN-Certbot) using Let's encrypt
 * the configuration of a [MariaDB Galera](https://github.com/titandc/titan-sc-documentation/wiki/EN-Mariadb-galera) cluster
 * the configuration of a [Pure-ftpd](https://github.com/titandc/titan-sc-documentation/wiki/EN-Pure-ftpd-virtual-users) with virtual users.
-* the IPv6 [configuration](https://github.com/titandc/titan-sc-documentation/wiki/Setup-ipv6#english) under Linux
+* the IPv6 [configuration](https://github.com/titandc/titan-sc-documentation/wiki/EN-Setup-ipv6) under Linux
