@@ -2,7 +2,7 @@
 
 Ce wiki vous présente :
 
-* la [connexion](https://github.com/titandc/titan-sc-documentation/wiki/SSH-connection#français) SSH aux machines SmallCloud
+* la [connexion](https://github.com/titandc/titan-sc-documentation/wiki/FR-SSH-connection) SSH aux machines SmallCloud
 * l'installation de l'outil titan-monitoring sous [Windows](https://github.com/titandc/titan-sc-documentation/wiki/FR-Monitoring-agent#windows) ou [Linux](https://github.com/titandc/titan-sc-documentation/wiki/FR-Monitoring-agent#linux)
 * l'automatisation de la [création de snapshots](https://github.com/titandc/titan-sc-documentation/wiki/Snapshot-rotate#français) sous Windows à l'aide de l'outil `titan-sc`
 * la génération d'un [certificat SSL](https://github.com/titandc/titan-sc-documentation/wiki/Certbot#français) à l'aide de let's encrypt
@@ -14,7 +14,7 @@ Ce wiki vous présente :
 
 This wiki presents to you:
 
-* the SSH [connection](https://github.com/titandc/titan-sc-documentation/wiki/SSH-connection#english) on SmallCloud machines
+* the SSH [connection](https://github.com/titandc/titan-sc-documentation/wiki/EN-SSH-connection) on SmallCloud machines
 * the installation of the titan-monitoring tool under [Windows](https://github.com/titandc/titan-sc-documentation/wiki/EN-Monitoring-agent#windows) or [Linux](https://github.com/titandc/titan-sc-documentation/wiki/EN-Monitoring-agent#linux)
 * the automation of the [creation of snapshots](https://github.com/titandc/titan-sc-documentation/wiki/Snapshot-rotate#english) under Windows using the tool `titan-sc`
 * the generation of an [SSL certificate](https://github.com/titandc/titan-sc-documentation/wiki/Certbot#english) using Let's encrypt
