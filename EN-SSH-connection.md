@@ -1,6 +1,6 @@
-# Summary
+# Preface
 
-- [Summary](#summary)
+- [Preface](#preface)
     - [SSH key](#ssh-key)
     - [Password](#password)
 

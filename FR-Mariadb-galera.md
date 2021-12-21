@@ -1,6 +1,6 @@
-# Sommaire
+# Introduction
 
-- [Sommaire](#sommaire)
+- [Introduction](#introduction)
   - [Architecture](#architecture)
   - [Configuration du réseau](#configuration-du-réseau)
   - [Configuration du cluster MariaDB Galera](#configuration-du-cluster-mariadb-galera)

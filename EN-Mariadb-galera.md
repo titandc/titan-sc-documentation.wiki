@@ -1,6 +1,6 @@
-# Summary
+# Preface
 
-- [Summary](#summary)
+- [Preface](#preface)
   - [Architecture](#architecture)
   - [Network configuration](#network-configuration)
   - [Configuring the MariaDB Galera cluster](#configuring-the-mariadb-galera-cluster)
