@@ -6,7 +6,9 @@
       - [Create users](#create-users)
       - [Modify a user](#modify-a-user)
       - [Delete a user](#delete-a-user)
+      - [Allow user with UUID less than 1000](#allow-user-with-uuid-less-than-1000)
       - [Enabling encryption](#enabling-encryption)
+    - [Install and configure fail2ban](#install-and-configure-fail2ban)
 
 This documentation describes how to install and configure the Pure-ftpd service with virtual users under Debian.
 
@@ -145,6 +147,16 @@ To delete the user `john`:
 pure-pw userdel john
 ```
 
+#### Allow user with UUID less than 1000
+
+By default, users authorized to connect must have an UID greater than 1000. Otherwise, the connection will be refused.
+
+To authorize a user with an UUID 33:
+
+```bash
+echo "33" > /etc/pure-ftpd/conf/MinUID
+```
+
 #### Enabling encryption
 
 Before enabling encryption, it is necessary to be certain that you have a valid certificate in your possession. This certificate must be deployed on the machine.
@@ -190,4 +202,24 @@ And finally, restart the service:
 
 ```bash
 systemctl restart pure-ftpd.service
+```
+
+### Install and configure fail2ban
+
+The installation of fail2ban is done by typing the following command on a Debian:
+
+```bash
+apt-get install fail2ban
+```
+
+To enable pure-ftpd configuration on fail2ban, type the following command:
+
+```bash
+printf "[pure-ftpd]\nenabled=true" >> /etc/fail2ban/jail.d/defaults-debian.conf
+```
+
+Reload fail2ban configuration:
+
+```bash
+systemctl reload fail2ban
 ```

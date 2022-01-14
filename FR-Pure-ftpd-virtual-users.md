@@ -6,7 +6,9 @@
       - [Création des utilisateurs](#création-des-utilisateurs)
       - [Modifier un utilisateur](#modifier-un-utilisateur)
       - [Supprimer un utilisateur](#supprimer-un-utilisateur)
+      - [Autoriser un utilisateur avec un UUID inférieur à 1 000](#autoriser-un-utilisateur-avec-un-uuid-inférieur-à-1-000)
       - [Activation du chiffrement](#activation-du-chiffrement)
+    - [Installer et configurer fail2ban](#installer-et-configurer-fail2ban)
 
 Cette documentation décrit comment installer et configurer le service Pure-ftpd avec des utilisateurs virtuels sous Debian.
 
@@ -139,6 +141,16 @@ Pour supprimer l'utilisateur `john` :
 pure-pw userdel john
 ```
 
+#### Autoriser un utilisateur avec un UUID inférieur à 1 000
+
+Par défaut, les utilisateurs autorisés à se connecter, doivent avoir un UID supérieur à 1 000. Dans le cas contraire, la connexion sera refusée.
+
+Pour autoriser un utilisateur avec un UUID 33 :
+
+```bash
+echo "33" > /etc/pure-ftpd/conf/MinUID
+```
+
 #### Activation du chiffrement
 
 Avant l’activation du chiffrement, il est nécessaire d’être certain d’avoir un certificat valide en sa possession. Ce certificat devra être déployé sur la machine.
@@ -184,4 +196,24 @@ Et pour finir, redémarrer le service :
 
 ```bash
 systemctl restart pure-ftpd.service
+```
+
+### Installer et configurer fail2ban
+
+L'installation de fail2ban se fait en tapant la commande suivante sur une Debian :
+
+```bash
+apt-get install fail2ban
+```
+
+Pour activer la configuration de pure-ftpd sur fail2ban, tapez la commande suivante :
+
+```bash
+printf "[pure-ftpd]\nenabled = true" >> /etc/fail2ban/jail.d/defaults-debian.conf
+```
+
+Recharger la configuration de fail2ban :
+
+```bash
+systemctl reload fail2ban
 ```
