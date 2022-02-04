@@ -3,6 +3,7 @@
 - [Preface](#preface)
     - [Installation](#installation)
     - [Configuration](#configuration)
+      - [Enable passive mode](#enable-passive-mode)
       - [Create users](#create-users)
       - [Modify a user](#modify-a-user)
       - [Delete a user](#delete-a-user)
@@ -57,6 +58,16 @@ When setting up the service for the first time, if no user is present, the servi
 ```bash
 systemctl restart pure-ftpd.service
 ```
+
+#### Enable passive mode
+
+To activate passive mode:
+
+```bash
+echo "30000 50000" > /etc/pure-ftpd/conf/PassivePortRange
+```
+
+Do not forget to modify the firewall if necessary.
 
 #### Create users
 

@@ -3,6 +3,7 @@
 - [Introduction](#introduction)
     - [Installation](#installation)
     - [Configuration](#configuration)
+      - [Activer le mode passif](#activer-le-mode-passif)
       - [Création des utilisateurs](#création-des-utilisateurs)
       - [Modifier un utilisateur](#modifier-un-utilisateur)
       - [Supprimer un utilisateur](#supprimer-un-utilisateur)
@@ -51,6 +52,16 @@ echo no > /etc/pure-ftpd/auth/70pam
 echo no > /etc/pure-ftpd/conf/PAMAuthentication
 ln -s /etc/pure-ftpd/conf/PureDB /etc/pure-ftpd/auth/50pure
 ```
+
+#### Activer le mode passif
+
+Pour activer le mode passif :
+
+```bash
+echo "30000 50000" > /etc/pure-ftpd/conf/PassivePortRange
+```
+
+Ne pas oublier de modifier le firewall si nécessaire.
 
 #### Création des utilisateurs
 
