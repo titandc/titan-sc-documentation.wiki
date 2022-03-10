@@ -43,7 +43,7 @@ rm -r linux-amd64
 Pour créer la tâche planifiée, executer la commande suivante (pensez à adapter l'heure de déclenchement des snapshots) :
 
 ```bash
-echo "30 1 * * * root /usr/local/bin/titan-sc snapshot rotate --server-uuid <server_uuid> -f >> /var/log/crontab-titan-sc.log" >> /etc/crontab
+echo "30 1 * * * root /usr/local/bin/titan-sc snapshot rotate --server-uuid <server_uuid> -f" >> /etc/crontab
 ```
 
 L'exemple précédent sera exécuté tous les jours à 1h30 du matin.

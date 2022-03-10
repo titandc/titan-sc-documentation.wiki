@@ -43,7 +43,7 @@ rm -r linux-amd64
 To create the scheduled task, run the following command (please adapt the trigger time of the snapshots to fit with your needs) :
 
 ```bash
-echo "30 3 * * * root /usr/local/bin/titan-sc snapshot rotate --server-uuid <server_uuid> -f >> /var/log/crontab-titan-sc.log" >> /etc/crontab
+echo "30 3 * * * root /usr/local/bin/titan-sc snapshot rotate --server-uuid <server_uuid> -f" >> /etc/crontab
 ```
 
 The previous example will run every day at 3:30 am.
