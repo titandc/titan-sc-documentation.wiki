@@ -1,10 +1,54 @@
 # Preface
 
 - [Preface](#preface)
-  - [Installation of the `titan-sc` tool](#installation-of-the-titan-sc-tool)
+- [Requirements](#requirements)
+- [Linux](#linux)
+  - [Installing the tool](#installing-the-tool)
   - [Create the scheduled task](#create-the-scheduled-task)
+- [Windows](#windows)
+  - [Installation of the `titan-sc` tool](#installation-of-the-titan-sc-tool)
+  - [Create the scheduled task](#create-the-scheduled-task-1)
 
 This procedure explains how to take automatic snapshots of your servers hosted on Titan SmallCloud from a Windows machine.
+
+# Requirements
+
+First of all, it is necessary to create an API key on the SC interface of Titan Datacenter.
+
+# Linux
+
+## Installing the tool
+
+
+On the [releases](https://github.com/titandc/titan-sc-cli/releases) page of the GitHub project, download the latest version of the tool:
+
+```bash
+# Adapt the version number if an update is available
+wget https://github.com/titandc/titan-sc-cli/releases/download/v3.0.6/linux-amd64.tgz
+
+# Untar the tool
+tar zxf linux-amd64.tgz
+cd linux-amd64
+
+# Copy the binary to /usr/local/bin/ and create the configuration file
+./titan-sc setup --token "API TOKEN"
+
+# Clean up
+cd ..
+rm -r linux-amd64
+```
+
+## Create the scheduled task
+
+To create the scheduled task, run the following command (please adapt the trigger time of the snapshots to fit with your needs) :
+
+```bash
+echo "30 3 * * * root /usr/local/bin/titan-sc snapshot rotate --server-uuid <server_uuid> -f >> /var/log/crontab-titan-sc.log" >> /etc/crontab
+```
+
+The previous example will run every day at 3:30 am.
+
+# Windows
 
 ## Installation of the `titan-sc` tool
 

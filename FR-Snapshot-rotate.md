@@ -1,10 +1,54 @@
 # Introduction
 
 - [Introduction](#introduction)
-  - [Installation de l'outil `titan-sc`](#installation-de-loutil-titan-sc)
+- [Pré-requis](#pré-requis)
+- [Linux](#linux)
+  - [Installation de l'outil](#installation-de-loutil)
   - [Création de la tâche planifiée](#création-de-la-tâche-planifiée)
+- [Windows](#windows)
+  - [Installation de l'outil `titan-sc`](#installation-de-loutil-titan-sc)
+  - [Création de la tâche planifiée](#création-de-la-tâche-planifiée-1)
 
-Cette procédure décrit comment automatiser la création des snapshots de vos serveurs hébergées sur Titan SmallCloud depuis une machine Windows.
+Cette procédure décrit comment automatiser la création des snapshots de vos serveurs hébergées sur Titan SmallCloud depuis une machine Windows ou Linux.
+
+# Pré-requis
+
+Avant toute chose, il est nécessaire de créer une clé API sur l'interface SC de Titan Datacenter.
+
+# Linux
+
+## Installation de l'outil
+
+
+Sur la page [releases](https://github.com/titandc/titan-sc-cli/releases) du projet GitHub, télécharger la dernière version de l'outil :
+
+```bash
+# Adapter le numéro de version si une mise à jour est disponible
+wget https://github.com/titandc/titan-sc-cli/releases/download/v3.0.6/linux-amd64.tgz
+
+# Décompresser l'outil
+tar zxf linux-amd64.tgz
+cd linux-amd64
+
+# Copier le binaire dans /usr/local/bin/ et créer le fichier de configuration
+./titan-sc setup --token "API TOKEN"
+
+# Nettoyage
+cd ..
+rm -r linux-amd64
+```
+
+## Création de la tâche planifiée
+
+Pour créer la tâche planifiée, executer la commande suivante (pensez à adapter l'heure de déclenchement des snapshots) :
+
+```bash
+echo "30 1 * * * root /usr/local/bin/titan-sc snapshot rotate --server-uuid <server_uuid> -f >> /var/log/crontab-titan-sc.log" >> /etc/crontab
+```
+
+L'exemple précédent sera exécuté tous les jours à 1h30 du matin.
+
+# Windows
 
 ## Installation de l'outil `titan-sc`
 
