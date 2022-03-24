@@ -166,17 +166,17 @@ echo "33" > /etc/pure-ftpd/conf/MinUID
 
 Avant l’activation du chiffrement, il est nécessaire d’être certain d’avoir un certificat valide en sa possession. Ce certificat devra être déployé sur la machine.
 
-Si vous ne disposez pas encore de certificat SSL, veuillez vous référer à la [documentation](https://github.com/titandc/titan-sc-documentation/wiki/Certbot#français) expliquant comment générer un certificat gratuitement à l'aide de let's encrypt.
+Si vous ne disposez pas encore de certificat SSL, veuillez vous référer à la [documentation](https://github.com/titandc/titan-sc-documentation/wiki/FR-Certbot) expliquant comment générer un certificat gratuitement à l'aide de let's encrypt.
 
 Il existe trois niveaux de configuration pour la partie chiffrement :
-* **1** : Désactivation du chiffrement et seul les connexions non-chiffrées sont acceptés (il s’agit du paramètre par défaut)
-* **2** : Les connexions chiffrées et non chiffrées sont acceptées
-* **3** : Seules les connexions chiffrées sont acceptées. Les connexions non cryptées seront refusées.
+* **0** : Désactivation du chiffrement et seul les connexions non-chiffrées sont acceptés (il s’agit du paramètre par défaut)
+* **1** : Les connexions chiffrées et non chiffrées sont acceptées
+* **2** : Seules les connexions chiffrées sont acceptées. Les connexions non cryptées seront refusées.
 
 Pour modifier la configuration, ici en acceptant les deux types de connexions :
 
 ```bash
-echo 2 > /etc/pure-ftpd/conf/TLS
+echo 1 > /etc/pure-ftpd/conf/TLS
 ```
 
 Il est nécessaire pour Pure-ftpd d'avoir le certificat et la clé dans le même fichier (exemple ici avec un certificat let's encrypt) :

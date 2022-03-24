@@ -172,17 +172,17 @@ echo "33" > /etc/pure-ftpd/conf/MinUID
 
 Before enabling encryption, it is necessary to be certain that you have a valid certificate in your possession. This certificate must be deployed on the machine.
 
-If you do not yet have an SSL certificate, please refer to the [documentation] (https://github.com/titandc/titan-sc-documentation/wiki/Certbot#english) explaining how to generate a certificate for free at the help from let's encrypt.
+If you do not yet have an SSL certificate, please refer to the [documentation] (https://github.com/titandc/titan-sc-documentation/wiki/EN-Certbot) explaining how to generate a certificate for free at the help from let's encrypt.
 
 There are three levels of configuration for the encryption part:
-* **1** : Disable encryption and only unencrypted connections are accepted (this is the default setting)
-* **2** : Encrypted and unencrypted connections are accepted
-* **3** : Only encrypted connections are accepted. Unencrypted connections will be refused.
+* **0** : Disable encryption and only unencrypted connections are accepted (this is the default setting)
+* **1** : Encrypted and unencrypted connections are accepted
+* **2** : Only encrypted connections are accepted. Unencrypted connections will be refused.
 
 To change the configuration:
 
 ```bash
-echo 2 > /etc/pure-ftpd/conf/TLS
+echo 1 > /etc/pure-ftpd/conf/TLS
 ```
 
 It is necessary for Pure-ftpd to have the certificate and the key in the same file (example here with a letsencrypt certificate):
